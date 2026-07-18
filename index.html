@@ -3,63 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ModernNest</title>
+    <title>Travella Contact</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="navbar">
-        <div class="logo"> ModernNest</div>
-        <nav>
-            <a href="#">Home</a>
-             <a href="#">Services</a>
-              <a href="#">Blogs</a>
-               <a href="#">About</a>
-                <a href="#">Contact</a>
-        </nav>
+    <header class="hero">
+        <div class="navbar">
+            <img src="dashicons--airplane.svg" alt="web image" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Tour List</a></li>
+                    <li><a href="#">Pages</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="btn">Contact Us</a>
+        </div>
+        <div class="hero-content">
+            <p>Home <span>></span> Contact</p>
+            <h1>Contact Us</h1>
+        </div>
     </header>
-    <section class="hero">
-        <div class="overlay1"> </div>
-            <div class="hero-content">
-                <h1>Home to Dream Interiors</h1>
-                <a href="#" class="btn">BOOK FREE CONSULTATION</a>
+    <!-- Contact Info Boxes ---->
+    <section class="contact-info">
+        <h3>Contact Us</h3>
+        <h2>Get In Touch With Travella</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+        <div class="info-boxes">
+            <div class="info-box dark">
+                <img src="fluent--location-12-regular.svg" alt="Location icon">
+                <h4>Our Location</h4>
+                <p>Katempe Estension ,Abuja, Nigeria.</p>
             </div>
-    </section>
-    <section class="stats">
-        <div class="stat">
-            <h2>5k</h2>
-            <p>Completed Projects</p>
-        </div>
-           <div class="stat">
-            <h2>20</h2>
-            <p>Years of works</p>
-        </div>
-           <div class="stat">
-            <h2>9k</h2>
-            <p>Satisfied Clients</p>
-        </div>
-           <div class="stat">
-            <h2>99%</h2>
-            <p>Happy Rate</p>
+            <div class="info-box">
+                <img src="tabler--phone-call.svg" alt="Phone number icon">
+                <h4>Phone Number</h4>
+                <p>+234-8116093479</p>
+            </div>
+            <div class="info-box dark">
+                <img src="marketeq--email-file.svg" alt="Email Icon">
+                <h4>Email Us</h4>
+                <p>support@wilmus.org</p>
+            </div>
+            <div class="info-box">
+                <img src="carbon--time.svg" alt="clock icon">
+                <h4>Working Hours</h4>
+                <p>Mon - Sat : 9.00 - 5.00</p>
+            </div>
         </div>
     </section>
-    <section class="card-container">
-        <div class="card card1">
-            <div class="overlay"></div>
-            <p>Full Home Interiors</p>
+
+    <!--- Contact Form --->
+    <section class="contact-map-form">
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31697.845561263177!2d6.1296533230913015!3d6.741690187536172!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104695d835affb47%3A0x3021cf4a05a2d69f!2sEkpoma%2C%20Edo!5e0!3m2!1sen!2sng!4v1746696411589!5m2!1sen!2sng"  width="600px" height="300px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
-        <div class="card top card2">
-            <div class="overlay"></div>
-            <p>Modular Kitchen</p>
-        </div>
-        <div class="card card3">
-            <div class="overlay"></div>
-            <p>Modular Furniture</p>
-        </div>
-           <div class="card top card4">
-            <div class="overlay"></div>
-            <p>Furniture & Decor</p>
-        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
     </section>
-    <p>©of martinnetwork</p>
+      <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-box1">
+        <img src="dashicons--airplane.svg" alt="Travella Logo">
+        <p><span>Head office</span><br>PMB 119 off jaye layout, <br>Katempe Estension,<br> Abuja, Nigeria.</p>
+      </div>
+
+      <div class="footer-box">
+        <h4>Other Pages</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Destination</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-box">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
