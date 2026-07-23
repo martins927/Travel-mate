@@ -11,7 +11,7 @@
         <div class="navbar">
             <img src="dashicons--airplane.svg" alt="web image" class="logo">
             <nav>
-                <ul>
+                <ul class="nav-links" id="navLinks">
                     <li><a href="#">Home</a></li>
                     <li><a href="#">About</a></li>
                     <li><a href="#">Tour List</a></li>
@@ -19,6 +19,7 @@
                     <li><a href="#">Blog</a></li>
                     <li><a href="#">Contact</a></li>
                 </ul>
+                <div class="nav-toggle" id="togglebtn">☰</div>
             </nav>
             <a href="#" class="btn">Contact Us</a>
         </div>
@@ -98,4 +99,17 @@
     </div>
   </footer>
 </body>
+ <script>
+       let togglebtn = document.getElementById('togglebtn');
+       let navLinks = document.getElementById('navLinks')
+
+       //toggle menu on click
+
+       togglebtn.addEventListener('click',
+        function() {
+            navLinks.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>
 </html>
