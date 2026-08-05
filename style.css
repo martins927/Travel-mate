@@ -231,6 +231,18 @@ footer {
         background-color: #333;
         transition: 0.5s;
     }
+    .logo{
+        width: 15px;
+        height:40px;
+        margin-right: 10px;
+    }
+    .btn {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    margin-right: -50px;
+    }
+
    .hero-content h1{
     font-size: 24px;
    }
